@@ -1,0 +1,112 @@
+{
+  "name": "Seven Days Without a Supplier",
+  "start": "2027-03-25",
+  "days": 7,
+  "product": "USB-C cable · 1 m",
+  "supplier": "Central Cable Supply",
+  "budget": 1200,
+  "locations": [
+    {
+      "id": "rau",
+      "name": "Rau shop",
+      "stock": 10,
+      "kind": "shop"
+    },
+    {
+      "id": "vijay",
+      "name": "Vijay Nagar shop",
+      "stock": 10,
+      "kind": "shop"
+    },
+    {
+      "id": "depot",
+      "name": "Indore warehouse",
+      "stock": 12,
+      "kind": "warehouse"
+    }
+  ],
+  "orders": [
+    {
+      "id": "PU-214",
+      "location": "rau",
+      "units": 8,
+      "due": "2027-03-25T17:00"
+    },
+    {
+      "id": "PU-215",
+      "location": "vijay",
+      "units": 6,
+      "due": "2027-03-25T18:00"
+    },
+    {
+      "id": "PU-216",
+      "location": "rau",
+      "units": 8,
+      "due": "2027-03-26T12:00"
+    },
+    {
+      "id": "PU-217",
+      "location": "vijay",
+      "units": 4,
+      "due": "2027-03-26T16:00"
+    },
+    {
+      "id": "PU-218",
+      "location": "rau",
+      "units": 10,
+      "due": "2027-03-27T12:00"
+    },
+    {
+      "id": "PU-219",
+      "location": "vijay",
+      "units": 8,
+      "due": "2027-03-27T16:00"
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "PO-461",
+      "location": "rau",
+      "units": 24,
+      "dispatch": "2027-03-25T08:00",
+      "eta": "2027-03-25T11:00",
+      "status": "scheduled",
+      "supplier": "Central Cable Supply"
+    },
+    {
+      "id": "PO-462",
+      "location": "vijay",
+      "units": 12,
+      "dispatch": "2027-03-26T08:00",
+      "eta": "2027-03-26T11:00",
+      "status": "scheduled",
+      "supplier": "Central Cable Supply"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "Q-17",
+      "kind": "warehouse transfer",
+      "source": "depot",
+      "destinations": [
+        "rau",
+        "vijay"
+      ],
+      "capacity": 12,
+      "eta": "2027-03-26T10:00",
+      "costPerUnit": 20
+    },
+    {
+      "id": "Q-22",
+      "kind": "backup supplier",
+      "source": "Palasia Electrical Wholesale",
+      "destinations": [
+        "rau",
+        "vijay"
+      ],
+      "capacity": 24,
+      "eta": "2027-03-26T10:00",
+      "costPerUnit": 40
+    }
+  ]
+}

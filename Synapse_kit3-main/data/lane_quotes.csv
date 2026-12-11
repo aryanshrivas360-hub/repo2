@@ -1,0 +1,9 @@
+warehouse,product,route,source,capacity,transit_days,rupees_per_unit
+W1,P06,transfer,W2,40,2,4
+W1,P06,alternate,S1,70,1,23
+W1,P08,transfer,W3,30,4,3
+W1,P08,alternate,S2,50,3,19
+W2,P09,transfer,W3,55,5,5
+W2,P09,alternate,S6,80,4,26
+W3,P10,transfer,W1,70,4,6
+W3,P10,alternate,S2,90,3,28

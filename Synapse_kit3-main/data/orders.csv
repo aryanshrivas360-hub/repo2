@@ -1,0 +1,9 @@
+id,warehouse,product,supplier,units,dispatch,eta,status
+MP-481,W1,P06,S3,80,2027-03-25,2027-03-26,planned
+MP-478,W1,P07,S4,100,2027-03-22,2027-03-24,in transit
+MP-486,W2,P09,S5,90,2027-03-26,,planned
+MP-489,W3,P10,S5,100,2027-03-27,,planned
+MP-482,W1,P12,S6,75,2027-03-23,,planned
+MP-477,W2,P01,S1,60,2027-03-21,2027-03-25,in transit
+MP-487,W3,P04,S2,55,2027-03-26,2027-03-29,planned
+MP-479,W2,P11,S6,50,2027-03-22,2027-03-30,in transit

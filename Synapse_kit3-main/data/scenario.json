@@ -1,0 +1,9 @@
+{
+  "name": "Narmada dispatch pause",
+  "start": "2027-03-23",
+  "horizon": 7,
+  "supplier": "S3",
+  "offline_day": 1,
+  "offline_days": 7,
+  "demand_increase_pct": {}
+}
